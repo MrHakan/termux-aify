@@ -1,5 +1,8 @@
 # aify — an AI CLI manager for Termux
 
+[![Downloads](https://img.shields.io/github/downloads/MrHakan/termux-aify/total?style=for-the-badge&logo=github&label=downloads&color=22c55e)](https://github.com/MrHakan/termux-aify/releases)
+[![Latest release](https://img.shields.io/github/v/release/MrHakan/termux-aify?style=for-the-badge&include_prereleases&label=release&color=1f2937)](https://github.com/MrHakan/termux-aify/releases/latest)
+
 `aify` is a Termux package that installs, updates, and runs **Claude Code, OpenAI Codex,
 GitHub Copilot CLI, Antigravity CLI (`agy`), opencode**, and similar terminal AI tools on your
 phone's Termux — all with a single command, and each one **on the right backend**.
